@@ -1,6 +1,7 @@
 {
   "name": "gema-web",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "dependencies": {
     "@monaco-editor/react": "^4.4.5",
